@@ -2,16 +2,16 @@ package Exersice01;
 
 import java.util.Scanner;
 
-public class StudentManagement {
+public class Student {
     private int studentID;
     private String studentName;
     private int studentAge;
     private String speciality;
 
-    public StudentManagement() {
+    public Student() {
     }
 
-    public StudentManagement(int studentID, String studentName, int studentAge, String speciality) {
+    public Student(int studentID, String studentName, int studentAge, String speciality) {
         this.studentID = studentID;
         this.studentName = studentName;
         this.studentAge = studentAge;
@@ -62,5 +62,9 @@ public class StudentManagement {
     }
     public void displayData(){
         System.out.println("MaSV: " + studentID + "Ten SV: " + studentName + "Tuoi: " + studentAge + "Chuyen nganh: " + speciality);
+    }
+
+    public String getStudentId() {
+        return String.valueOf(studentID);
     }
 }
